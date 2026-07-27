@@ -1,0 +1,27 @@
+{
+  "name": "palm-inventory-backend",
+  "version": "1.0.0",
+  "description": "Backend for Agricultural Inventory System",
+  "main": "server.js",
+  "scripts": {
+    "build": "node -e \"console.log('Backend build check passed (no compile step required).')\"",
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node models/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.0.0",
+    "cors": "^2.8.5",
+    "deasync": "^0.1.31",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.22.0",
+    "serverless-http": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
